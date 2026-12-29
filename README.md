@@ -1,12 +1,12 @@
 # weather.cli
 
-A lightweight terminal-based Python application built for that connects to the Open-Meteo public weather API, fetches hourly forecast data in JSON format, and displays it directly in the terminal.
+A lightweight terminal-based Python application built for that connects to the Open-Meteo public weather API, fetches 24 hour forecast data of whole day in JSON format, and displays it directly in the terminal.
 
 ---
 
 ## Project Description
 
-This program uses Python's standard library (`urllib.request` and `json`) to send an HTTP GET request to a keyless public REST API, process the received JSON response, and display the next 6 hours of temperature, relative humidity, and wind speed in the terminal.
+This program uses Python's standard library (`urllib.request` and `json`) to send an HTTP GET request to a keyless public REST API, process the received JSON response, and display the 24 hours  of temperature, relative humidity, and wind speed in the terminal of that day.
 
 ---
 
