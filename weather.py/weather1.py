@@ -9,7 +9,7 @@ def fetch_weather(url: str) -> dict:
         return json.loads(response.read().decode("utf-8"))
 
 
-def display_weather(payload: dict, hours: int = 6) -> None:
+def display_weather(payload: dict, hours: int = 24) -> None:
     hourly = payload["hourly"]
     times = hourly["time"][:hours]
     temps = hourly["temperature_2m"][:hours]
